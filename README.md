@@ -1,4 +1,4 @@
-# 📡 AI-Driven Self-Healing Network
+ <h1 align="center">📡 AI-Driven Self-Healing Network</h1>
 
 <p align="center">
   <img src="assets/network-hero.png" width="480" alt="Global Network Connectivity"/>
@@ -18,29 +18,25 @@
 
 ---
 
-## ✨ Overview
+<h2>✨ Overview</h2>
 
 AI-Driven Self-Healing Network is an academic project exploring intelligent monitoring and recovery in wireless Software Defined Networking (SDN).
 
 The system implements a wireless network topology using Mininet-WiFi, monitors simulated Received Signal Strength Indicator (RSSI) values, identifies weak signal conditions and generates self-healing decisions suggesting a switch to a backup access point.
 
-## 🌐 AI-Powered Digital Network
+<h2>🌐 AI-Powered Digital Network</h2>
 
 <p align="center">
   <img src="assets/network-flow.png" width="420" alt="AI-Powered Digital Network"/>
 </p>
 
-<p align="center">
-  <em>Visual representation of interconnected digital systems and intelligent network communication.</em>
-</p>
-
-## 🎯 Problem Statement
+<h2>🎯 Problem Statement</h2>
 
 Wireless networks can experience weak signal strength, connectivity issues and network performance degradation.
 
 Traditional networks often require manual monitoring and recovery. This project explores an intelligent approach to monitoring wireless network conditions and generating self-healing decisions.
 
-## 🚀 Key Features
+<h2>🚀 Key Features</h2>
 
 - 📡 Wireless SDN topology using Mininet-WiFi.
 - 📊 RSSI monitoring for wireless stations.
@@ -49,7 +45,7 @@ Traditional networks often require manual monitoring and recovery. This project 
 - 🔄 Simulated backup access-point switching decisions.
 - ⏱️ Continuous monitoring at regular intervals.
 
-## 🏗️ System Architecture
+<h2>🏗️ System Architecture</h2>
 
 ```mermaid
 flowchart TD
@@ -62,7 +58,7 @@ flowchart TD
     G --> H["Suggest Backup AP - ap2"]
 ```
 
-## 🌐 Wireless SDN Topology
+<h2>🌐 Wireless SDN Topology</h2>
 
 The implemented topology consists of a centralized SDN controller, an SDN switch, two wireless access points and two wireless stations.
 
@@ -82,9 +78,9 @@ The implemented topology consists of a centralized SDN controller, an SDN switch
 - The SDN controller manages the network components.
 - RSSI monitoring identifies weak wireless signal conditions.
 
-## 🧩 Project Modules
+<h2>🧩 Project Modules</h2>
 
-### 1. Wireless Network Topology
+<h3>1. Wireless Network Topology</h3>
 
 **File:** `topology/self_healing_topology.py`
 
@@ -93,7 +89,7 @@ The implemented topology consists of a centralized SDN controller, an SDN switch
 - Establishes network links.
 - Visualizes the topology using Mininet-WiFi.
 
-### 2. RSSI Monitoring Module
+<h3>2. RSSI Monitoring Module</h3>
 
 **File:** `monitoring/rssi_monitor.py`
 
@@ -103,7 +99,7 @@ The implemented topology consists of a centralized SDN controller, an SDN switch
 - Stores timestamped readings in CSV format.
 - Repeats monitoring every five seconds.
 
-### 3. Decision Engine
+<h3>3. Decision Engine</h3>
 
 **File:** `ml_model/decision_engine.py`
 
@@ -114,7 +110,7 @@ The implemented topology consists of a centralized SDN controller, an SDN switch
 
 **Implementation note:** The recovered decision engine uses threshold-based logic rather than a trained machine learning model. The backup switching action is printed as a simulation; actual access-point switching is not implemented.
 
-## 🛠️ Technology Stack
+<h2>🛠️ Technology Stack</h2>
 
 | Layer | Technology |
 |---|---|
@@ -127,7 +123,7 @@ The implemented topology consists of a centralized SDN controller, an SDN switch
 | Operating System | Ubuntu Linux |
 | Virtualization | Oracle VirtualBox |
 
-## 📁 Project Structure
+<h2>📁 Project Structure</h2>
 
 ```text
 AI-Driven-Self-Healing-Network/
@@ -152,28 +148,28 @@ AI-Driven-Self-Healing-Network/
 └── .gitignore
 ```
 
-## ⚙️ Installation and Setup
+<h2>⚙️ Installation and Setup</h2>
 
-### Prerequisites
+<h3>Prerequisites</h3>
 
 - Ubuntu Linux
 - Python 3
 - Mininet-WiFi
 - Git
 
-### 1. Clone the Repository
+<h3>1. Clone the Repository</h3>
 
 ```bash
 git clone https://github.com/SejalHalgekar/AI-Driven-Self-Healing-Network.git
 ```
 
-### 2. Navigate to the Project
+<h3>2. Navigate to the Project</h3>
 
 ```bash
 cd AI-Driven-Self-Healing-Network
 ```
 
-### 3. Install Python Dependencies
+<h3>3. Install Python Dependencies</h3>
 
 ```bash
 pip3 install -r requirements.txt
@@ -181,13 +177,13 @@ pip3 install -r requirements.txt
 
 Mininet-WiFi and its system dependencies must be installed separately.
 
-### 4. Run the Network Topology
+<h3>4. Run the Network Topology</h3>
 
 ```bash
 sudo python3 topology/self_healing_topology.py
 ```
 
-### 5. Run RSSI Monitoring
+<h3>5. Run RSSI Monitoring</h3>
 
 Open another terminal from the project root:
 
@@ -196,7 +192,7 @@ cd monitoring
 python3 rssi_monitor.py
 ```
 
-### 6. Run the Decision Engine
+<h3>6. Run the Decision Engine</h3>
 
 Open another terminal from the project root:
 
@@ -207,7 +203,7 @@ python3 decision_engine.py
 
 Press `Ctrl + C` to stop the monitoring processes.
 
-## 📊 Sample Output
+<h2>📊 Sample Output</h2>
 
 ```text
 Starting AI Self-Healing RSSI Monitoring...
@@ -226,7 +222,7 @@ SELF-HEALING ACTION: Switching sta1 to Backup AP (ap2)
 
 *Illustrative output based on the recovered monitoring and decision-engine logic.*
 
-## 🔮 Future Scope
+<h2>🔮 Future Scope</h2>
 
 - Real-time wireless RSSI collection.
 - Actual automatic access-point switching.
@@ -236,15 +232,7 @@ SELF-HEALING ACTION: Switching sta1 to Backup AP (ap2)
 - IoT network integration.
 - Cloud-based deployment.
 
-## 👩‍💻 Project Information
-
-**Institution:** KLE Technological University
-
-**School:** School of Computer Science and Engineering
-
-**Project Guide:** Prof. Amey Muchundi
-
-## 🤝 Project Author
+<h2>🤝 Project Author</h2>
 
 **Sejal Halgekar**
 
