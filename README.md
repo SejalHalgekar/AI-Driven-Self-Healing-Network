@@ -1,11 +1,11 @@
 # 📡 AI-Driven Self-Healing Network
 
 <p align="center">
-  <img src="assets/network-hero.png" width="100%" alt="AI-Driven Self-Healing Network"/>
+  <img src="assets/network-hero.png" width="480" alt="Global Network Connectivity"/>
 </p>
 
 <p align="center">
-  <b>Intelligent Wireless Networking | Software Defined Networking | Real-Time Traffic Analytics</b>
+  <strong>Intelligent Wireless Networking | Software Defined Networking | Real-Time Traffic Analytics</strong>
 </p>
 
 <p align="center">
@@ -24,14 +24,14 @@ AI-Driven Self-Healing Network is an academic project exploring intelligent moni
 
 The system implements a wireless network topology using Mininet-WiFi, monitors simulated Received Signal Strength Indicator (RSSI) values, identifies weak signal conditions and generates self-healing decisions suggesting a switch to a backup access point.
 
-## 🎬 Network Operation Visualization
+## 🌐 AI-Powered Digital Network
 
 <p align="center">
-  <img src="assets/network-flow.gif" width="100%" alt="Network monitoring and simulated self-healing animation"/>
+  <img src="assets/network-flow.png" width="420" alt="AI-Powered Digital Network"/>
 </p>
 
 <p align="center">
-  <i>Illustrative visualization of network monitoring, weak-signal detection and simulated backup-path recovery.</i>
+  <em>Visual representation of interconnected digital systems and intelligent network communication.</em>
 </p>
 
 ## 🎯 Problem Statement
@@ -84,18 +84,18 @@ The implemented topology consists of a centralized SDN controller, an SDN switch
 
 ## 🧩 Project Modules
 
-**1. Wireless Network Topology**
+### 1. Wireless Network Topology
 
-File: `topology/self_healing_topology.py`
+**File:** `topology/self_healing_topology.py`
 
 - Creates wireless stations and access points.
 - Configures the SDN switch and controller.
 - Establishes network links.
 - Visualizes the topology using Mininet-WiFi.
 
-**2. RSSI Monitoring Module**
+### 2. RSSI Monitoring Module
 
-File: `monitoring/rssi_monitor.py`
+**File:** `monitoring/rssi_monitor.py`
 
 - Monitors two wireless stations.
 - Generates simulated RSSI readings.
@@ -103,9 +103,9 @@ File: `monitoring/rssi_monitor.py`
 - Stores timestamped readings in CSV format.
 - Repeats monitoring every five seconds.
 
-**3. Decision Engine**
+### 3. Decision Engine
 
-File: `ml_model/decision_engine.py`
+**File:** `ml_model/decision_engine.py`
 
 - Reads network monitoring records.
 - Checks RSSI values against a predefined threshold.
@@ -134,7 +134,7 @@ AI-Driven-Self-Healing-Network/
 │
 ├── assets/
 │   ├── network-hero.png
-│   └── network-flow.gif
+│   └── network-flow.png
 │
 ├── ml_model/
 │   └── decision_engine.py
@@ -154,26 +154,26 @@ AI-Driven-Self-Healing-Network/
 
 ## ⚙️ Installation and Setup
 
-**Prerequisites**
+### Prerequisites
 
 - Ubuntu Linux
 - Python 3
 - Mininet-WiFi
 - Git
 
-**1. Clone the repository**
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/SejalHalgekar/AI-Driven-Self-Healing-Network.git
 ```
 
-**2. Navigate to the project**
+### 2. Navigate to the Project
 
 ```bash
 cd AI-Driven-Self-Healing-Network
 ```
 
-**3. Install Python dependencies**
+### 3. Install Python Dependencies
 
 ```bash
 pip3 install -r requirements.txt
@@ -181,13 +181,13 @@ pip3 install -r requirements.txt
 
 Mininet-WiFi and its system dependencies must be installed separately.
 
-**4. Run the network topology**
+### 4. Run the Network Topology
 
 ```bash
 sudo python3 topology/self_healing_topology.py
 ```
 
-**5. Run RSSI monitoring**
+### 5. Run RSSI Monitoring
 
 Open another terminal from the project root:
 
@@ -196,7 +196,7 @@ cd monitoring
 python3 rssi_monitor.py
 ```
 
-**6. Run the decision engine**
+### 6. Run the Decision Engine
 
 Open another terminal from the project root:
 
@@ -254,7 +254,7 @@ SELF-HEALING ACTION: Switching sta1 to Backup AP (ap2)
 ---
 
 <p align="center">
-  <b>Exploring Intelligent Networking and Automated Network Recovery.</b>
+  <strong>Exploring Intelligent Networking and Automated Network Recovery.</strong>
   <br/>
   ⭐ Thank you for visiting this project!
 </p>
